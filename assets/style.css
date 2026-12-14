@@ -1314,6 +1314,73 @@ body.modal-open {
   min-width: 0;
 }
 
+/* booking button under a headshot */
+.book-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 0.6rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration: none;
+  color: var(--void);
+  background: var(--photon);
+  border: 1px solid var(--photon);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.book-btn:hover {
+  color: var(--photon);
+  background: transparent;
+}
+
+.book-btn:focus-visible {
+  outline: 2px solid var(--photon);
+  outline-offset: 3px;
+}
+
+/* ==== Booking page ==== */
+
+.booking {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 7rem 1.25rem 4rem;
+}
+
+.booking-title {
+  margin-top: 0.75rem;
+}
+
+.booking .subhead {
+  margin: 1rem 0 2rem;
+}
+
+/* Google's scheduler is light-themed, so give it a white sheet */
+.booking-frame {
+  background: #fff;
+  border-top: 2px solid var(--photon);
+}
+
+.booking-frame iframe {
+  display: block;
+}
+
+.booking-fallback {
+  margin-top: 1rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  color: var(--ghost);
+}
+
+.booking-fallback a {
+  color: var(--photon);
+}
+
 .member-name {
   font-size: 1.15rem;
   line-height: 1.25;

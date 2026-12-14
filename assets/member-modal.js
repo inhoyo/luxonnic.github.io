@@ -50,10 +50,13 @@
   }
 
   cards.forEach(function (card) {
-    card.addEventListener("click", function () {
+    card.addEventListener("click", function (e) {
+      // links inside a card (e.g. booking) navigate instead of opening the profile
+      if (e.target.closest("a")) return;
       openModal(card);
     });
     card.addEventListener("keydown", function (e) {
+      if (e.target.closest("a")) return;
       if (e.key === "Enter" || e.key === " " || e.key === "Spacebar") {
         e.preventDefault();
         openModal(card);
