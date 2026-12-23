@@ -1655,3 +1655,38 @@ body.modal-open {
     padding: 0 1.75rem 4rem;
   }
 }
+/* ==== Polish: hover and keyboard focus (added without changing layout) ==== */
+
+.news-card {
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.news-card:hover {
+  border-color: rgba(var(--photon-rgb), 0.55);
+  background-color: rgba(var(--iris-rgb), 0.06);
+}
+
+.news-card a {
+  color: var(--photon);
+  text-decoration-color: rgba(var(--photon-rgb), 0.4);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.news-card a:hover {
+  text-decoration-color: var(--photon);
+}
+
+.footer-cta-link {
+  transition: border-color 0.2s ease, letter-spacing 0.3s ease;
+}
+
+.footer-cta-link:hover {
+  letter-spacing: 0.12em;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--photon);
+  outline-offset: 4px;
+}
