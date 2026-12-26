@@ -1383,6 +1383,30 @@ body.modal-open {
   color: var(--photon);
 }
 
+/* booking form (book-inho.html) */
+.bk [hidden] { display: none !important; }
+.bk-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; margin-top: 1rem; }
+.bk-card { min-width: 0; padding: 1.25rem; background: var(--surface); border-top: 2px solid var(--photon); }
+.bk-details { margin-top: 1rem; }
+.bk-card h2 { margin-bottom: 0.9rem; font-family: "Space Grotesk", sans-serif; font-size: 1.1rem; }
+.bk-days, .bk-times { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 0.5rem; }
+.bk button { cursor: pointer; }
+.bk-chip, .bk-submit { min-height: 44px; font-family: "JetBrains Mono", monospace; font-size: 0.75rem; border: 1px solid rgba(var(--photon-rgb), 0.25); }
+.bk-chip { background: transparent; color: var(--ink); }
+.bk-chip:hover { border-color: var(--photon); }
+.bk-chip[aria-pressed="true"], .bk-submit { background: var(--photon); border-color: var(--photon); color: var(--void); }
+.bk button:focus-visible, .bk input:focus-visible, .bk textarea:focus-visible { outline: 2px solid var(--photon); outline-offset: 3px; }
+.bk-submit { font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.bk form { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.bk label { display: grid; gap: 0.3rem; font-size: 0.85rem; }
+.bk input:not([type="checkbox"]), .bk textarea { width: 100%; padding: 0.6rem 0.75rem; background: var(--void); border: 1px solid rgba(var(--photon-rgb), 0.25); color: var(--ink); font: inherit; }
+.bk label.bk-check { display: flex; align-items: flex-start; gap: 0.5rem; }
+.bk-check a { color: var(--photon); }
+.bk-hp { position: absolute; left: -9999px; }
+.bk-note { font-size: 0.9rem; color: var(--ghost); }
+.bk-status { margin-top: 1rem; }
+@media (max-width: 700px) { .bk-grid { grid-template-columns: 1fr; } }
+
 .member-name {
   font-size: 1.15rem;
   line-height: 1.25;

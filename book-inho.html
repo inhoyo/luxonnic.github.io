@@ -36,21 +36,34 @@
     <h1 class="display-h2 booking-title">30 minutes with In-Ho</h1>
     <p class="subhead">Pick a date and time that suits you.</p>
 
-    <div class="booking-frame">
-      <!-- Google Calendar Appointment Scheduling begin -->
-      <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ03baYb3r1xVVJo9yp-jGiiC96R21M5ixs68Y85BrLvkeeVPZ9R23VjRsoGosGUxcbxWSNOyemr?gv=true" style="border: 0" width="100%" height="600" frameborder="0" title="Appointment booking calendar"></iframe>
-      <!-- end Google Calendar Appointment Scheduling -->
+    <div class="bk">
+      <p class="bk-note">Times are shown in your time zone (<span id="tz"></span>).</p>
+      <div class="bk-grid">
+        <section class="bk-card">
+          <h2>1. Day</h2>
+          <div class="bk-days" id="days"></div>
+        </section>
+        <section class="bk-card">
+          <h2>2. Time</h2>
+          <div class="bk-times" id="times"></div>
+          <p class="bk-note" id="hint">Loading free times…</p>
+        </section>
+      </div>
+      <section class="bk-card bk-details" id="details" hidden>
+        <h2>3. Your details</h2>
+        <p class="bk-note" id="chosen"></p>
+        <form id="form">
+          <label>Name <input name="name" required maxlength="80" autocomplete="name" /></label>
+          <label>Email <input name="email" type="email" required maxlength="120" autocomplete="email" /></label>
+          <label>What would you like to talk about? (optional) <textarea name="note" rows="3" maxlength="500"></textarea></label>
+          <input class="bk-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <label class="bk-check"><input type="checkbox" required />
+            <span>My name and email may be used to arrange this meeting (<a href="impressum.html#terminbuchung" target="_blank">privacy notice, German</a>).</span></label>
+          <button class="bk-submit">Confirm booking</button>
+        </form>
+      </section>
+      <p class="bk-status" id="status" role="status"></p>
     </div>
-
-    <p class="booking-fallback">
-      Calendar not loading?
-      <a
-        href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ03baYb3r1xVVJo9yp-jGiiC96R21M5ixs68Y85BrLvkeeVPZ9R23VjRsoGosGUxcbxWSNOyemr"
-        target="_blank"
-        rel="noopener noreferrer"
-        >Open it in Google Calendar</a
-      >.
-    </p>
   </main>
 
   <footer class="footer-cta">
@@ -59,5 +72,6 @@
       <a href="impressum.html">Impressum</a>
     </div>
   </footer>
+  <script src="assets/booking.js"></script>
 </body>
 </html>
