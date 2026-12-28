@@ -1,89 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <script>document.documentElement.classList.add("js");</script>
-  <meta charset="UTF-8" />
-  <title>LUXONNIC: We form intelligence with light</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="LUXONNIC is a Berlin-based, Fraunhofer-spun-off deep-tech company building a trainable photonic neural processor that replaces power-hungry DSPs inside AI-factory transceivers."
-  />
-  <link rel="icon" type="image/png" href="assets/luxonnic_icon.png" />
-
-  <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="assets/style.css" />
-</head>
-<body class="home">
-  <div id="intro" aria-hidden="true">
-    <video id="intro-video" class="intro-video" muted playsinline preload="auto" poster="assets/luxonnic-logo-reveal-poster.jpg">
-      <source src="assets/luxonnic-logo-reveal.webm" type="video/webm" />
-      <source src="assets/luxonnic-logo-reveal.mp4" type="video/mp4" />
-    </video>
-    <p id="intro-tagline" class="intro-tagline">
-      We form intelligence with light.
-    </p>
-    <button id="intro-skip" type="button">Skip</button>
-  </div>
-
-  <nav class="nav" aria-label="Main">
-    <a class="wordmark" href="index.html"><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC" /></a>
-    <div class="nav-right">
-      <a class="nav-link" href="solution.html">Solution</a>
-      <a class="nav-link" href="about.html">About</a>
-      <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
-    </div>
-  </nav>
-
-  <main>
-  <header class="h-hero">
-    <div class="h-intro">
-      <h1>AI factories are hitting a power wall.</h1>
-      <div>
-        <p>LUXONNIC replaces the power-hungry DSP inside optical transceivers with a photonic chip that runs at under 1&nbsp;W.</p>
-        <div class="h-acts"><a class="btn" href="solution.html"><b>Explore our solution</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a><a class="plain" href="about.html">Meet the team</a></div>
-      </div>
-    </div>
-    <div class="h-stage">
-      <div class="h-frame">
-        <video id="film" muted playsinline preload="auto" poster="assets/luxonnicore-zoom-poster.jpg" aria-label="LUXONNICore taking the DSP's place inside a transceiver">
-          <source src="assets/luxonnicore-zoom.mp4" type="video/mp4" />
-        </video>
-        <svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><polyline points="565,322 720,88 868,88" vector-effect="non-scaling-stroke" /><circle cx="565" cy="322" r="7" /></svg>
-        <span class="h-corner a"></span><span class="h-corner b"></span><span class="h-corner c"></span><span class="h-corner d"></span>
-      </div>
-      <div class="h-readout">
-        <p class="h-name">LUXONNICore</p>
-        <dl>
-          <div><dt>Power</dt><dd>under 1 W</dd></div>
-          <div><dt>ADC</dt><dd>none</dd></div>
-          <div><dt>Training</dt><dd>in situ</dd></div>
-          <div><dt>Multiplexing</dt><dd>WDM-native</dd></div>
-        </dl>
-      </div>
-    </div>
-  </header>
-
-  <section class="h-light h-say">
-    <h2><span>Every AI factory runs on light. </span><span>Inside each transceiver, a DSP cleans the signal and burns the power budget. </span><span>We clean it while it is still light.</span></h2>
-  </section>
-
-  <section class="h-light h-watts">
-    <h2>Same job, a fraction of the power.</h2>
-    <div><p><span>Transceiver with DSP</span><strong>20 W</strong></p><hr class="is-dsp" /></div>
-    <div><p><span>LUXONNIC photonic chip</span><strong>&lt;1 W</strong></p><hr class="is-lux" /></div>
-  </section>
-
-  <section class="h-path">
-    <h2>A neural network built from light itself.</h2>
-    <ol>
-      <li><h3>Distorted light arrives</h3><p>Straight from the fibre, still optical.</p></li>
-      <li><h3>The chip equalises it</h3><p>No ADC and no digital compute. Trained in situ and reconfigurable.</p></li>
-      <li><h3>Clean signal leaves</h3><p>DSP-grade, at under 1&nbsp;W.</p></li>
-    </ol>
-  </section>
-
-  <section class="supporters" aria-label="Supported by">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LUXONNIC: We form intelligence with light</title>
+<meta name="description" content="LUXONNIC builds photonic chips for AI data links. Currently in stealth.">
+<link rel="icon" type="image/png" href="assets/luxonnic_icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css"><link rel="stylesheet" href="assets/style.css">
+<style>
+body.s{background:#07090b;color:#f3f5f7;font-family:Onest,sans-serif}
+body.s:before,body.s:after{display:none}
+.s header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.5rem clamp(1.25rem,4vw,3.5rem)}
+.s header img{width:10rem}
+.go{display:inline-flex;align-items:center;height:2.9rem;padding:0 1.4rem;border-radius:99px;background:#fff;color:#07090b;text-decoration:none;font-weight:500}
+.go:hover{background:#cfd6de}
+.s h1{text-align:center;font-size:clamp(min(2.6rem,11vw),6.4vw,6.5rem);font-weight:500;letter-spacing:-.045em;line-height:1;text-wrap:balance;max-width:12em;margin:clamp(2rem,7vh,5rem) auto 1.25rem;padding:0 1rem}
+.s main>p{text-align:center;color:#9aa4b0;font-size:1.15rem;padding:0 1.25rem}
+.s video{display:block;width:100%;max-width:1280px;margin:clamp(1.5rem,5vh,3rem) auto;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+@media(max-width:700px){.s video{aspect-ratio:4/3}}
+.s footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:2rem clamp(1.25rem,4vw,3.5rem);color:#9aa4b0;font-size:.9rem;text-align:left;background:none;border:0}
+.s .supporters-label{color:#9aa4b0}
+</style></head>
+<body class="s">
+<header><img src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC"><a class="go" href="mailto:luxonnic@hhi.fraunhofer.de">Get in touch</a></header>
+<main>
+<h1>We form intelligence with light.</h1>
+<p>Photonic chips for AI data links. Currently in stealth.</p>
+<video autoplay muted playsinline poster="assets/luxonnicore-zoom-poster.jpg" aria-label="A photonic chip dropping into an optical transceiver"><source src="assets/luxonnicore-zoom.mp4" type="video/mp4"></video>
+<section class="supporters" aria-label="Supported by">
     <p class="supporters-label eyebrow-mono">Supported by:</p>
     <div class="marquee">
       <div class="marquee-track">
@@ -97,154 +37,7 @@
       </div>
     </div>
   </section>
-
-  <section class="h-news" id="news">
-    <h2>Latest news</h2>
-    <ul>
-      <li>
-        <p class="h-when">11 December</p>
-        <div>
-          <h3>We won the Audience Award at the AHEAD Pitch Night!</h3>
-          <p class="h-where">Fraunhofer AHEAD · Pitch Night · Fraunhofer IPA, Stuttgart</p>
-          <p>Voted audience favorite in Stuttgart. Congrats to fellow HHI
-          spin-off fiber-like on the jury award!
-          <a
-            href="https://lnkd.in/p/dkS_jmib"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Read more</a
-          ></p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">13 October</p>
-        <div>
-          <h3>We've joined the Fraunhofer AHEAD accelerator, Batch 20!</h3>
-          <p class="h-where">Fraunhofer AHEAD · Batch 20 · Deep-Tech Technology Transfer
-          Program</p>
-          <p>Selected for Batch 20 of
-          <a
-            href="https://www.ahead.fraunhofer.de/en.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Fraunhofer AHEAD</a
-          >. Phase 1 brings up to six months, €50,000 in funding, coaching
-          and access to Fraunhofer labs.</p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">18 September</p>
-        <div>
-          <h3>Welcome aboard, Mariia!</h3>
-          <p class="h-where">Working Student · Communication, Marketing &amp; Business
-          Development</p>
-          <p>Mariia Sokolova joins us as Working Student in Communication,
-          Marketing &amp; Business Development. 안녕하세요, Mariia!</p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">11 September</p>
-        <div>
-          <h3>We're joining Creative Destruction Lab's Next Gen Computing stream!</h3>
-          <p class="h-where">CDL-Berlin × CDL-Paris · In Partnership with HEC Paris &amp; ESMT
-          Berlin</p>
-          <p>Accepted into the
-          <a
-            href="https://www.creativedestructionlab.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Creative Destruction Lab</a
-          >'s Next Gen Computing stream for 2026/27, a nine-month,
-          equity-free venture program.</p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">8 September</p>
-        <div>
-          <h3>We'll be at the Berlin 6G Conference. Let's grab a coffee!</h3>
-          <p class="h-where">bcc Berlin Congress Center, Berlin · Sept 8–10, 2026</p>
-          <p>Heading to the
-          <a
-            href="https://www.berlin-6g-conference.de/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Berlin 6G Conference</a
-          >
-          next week. Reach out, and let's talk photonics and 6G.</p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">27 August</p>
-        <div>
-          <h3>We won the pitch competition at Deep Tech Night!</h3>
-          <p class="h-where">Lanolin Fabrik, Berlin · Hosted by Silicon Allee × Fraunhofer HHI</p>
-          <p>First place at Deep Tech Night: Quantum &amp; Photonics. Thanks to
-          Silicon Allee and Fraunhofer HHI for hosting.</p>
-        </div>
-      </li>
-      <li>
-        <p class="h-when">27 August</p>
-        <div>
-          <h3>We'll be at Deep Tech Night: Quantum &amp; Photonics</h3>
-          <p class="h-where">Lanolin Fabrik, Berlin · 5:00–8:00 PM · Hosted by Silicon Allee ×
-          Fraunhofer HHI</p>
-          <p>Five photonics and quantum startups pitch to investors and
-          researchers. Come say hi.</p>
-        </div>
-      </li>
-    </ul>
-  </section>
-
-  <section class="h-team">
-    <h2>Born at Fraunhofer HHI.</h2>
-    <div class="h-faces">
-      <img src="assets/team-inho.jpg" alt="Dr. In-Ho Baek" loading="lazy" />
-      <img src="assets/team-mahdi.jpg" alt="Mahdi Kaveh" loading="lazy" />
-      <img src="assets/team-mariia.jpg" alt="Mariia Sokolova" loading="lazy" />
-      <img src="assets/team-shuhan.jpg" alt="Shuhan Miao" loading="lazy" />
-      <img src="assets/team-prerana.jpg" alt="Prerana Maheshwari" loading="lazy" />
-      <img src="assets/team-sarah.jpg" alt="Sarah Nasution" loading="lazy" />
-      <img src="assets/team-vaibhav.jpg" alt="Vaibhav Jain" loading="lazy" />
-      <img src="assets/team-georgios.jpg" alt="Georgios Zelenitsas" loading="lazy" />
-      <img src="assets/team-robert.jpg" alt="Dr. Robert Elschner" loading="lazy" />
-      <img src="assets/team-colja.jpg" alt="Dr. Colja Schubert" loading="lazy" />
-      <img src="assets/team-ronald.jpg" alt="Prof. Dr. Ronald Freund, MBA" loading="lazy" />
-    </div>
-    <a class="plain" href="about.html">Meet the whole team</a>
-  </section>
-  </main>
-
-  <footer>
-    <div class="h-end">
-      <h2>Light moves faster than electricity.</h2>
-      <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
-      <div class="affiliation">
-      <span class="affiliation-label">Part of the</span>
-      <a
-        class="affiliation-link"
-        href="https://www.xg-incubator.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          class="affiliation-logo"
-          src="assets/xg-incubator-logo.webp"
-          alt="xG Incubator"
-          width="152"
-          height="22"
-        />
-      </a>
-    </div>
-    </div>
-    <div class="h-bar">
-      <span>© 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off</span>
-      <a href="impressum.html">Impressum &amp; Datenschutz</a>
-    </div>
-  </footer>
-
-  <script src="assets/intro.js"></script>
-  <script src="assets/marquee.js"></script>
-  <script src="assets/buttons.js"></script>
-  <script src="assets/film.js"></script>
-</body>
-</html>
+</main>
+<footer><span>© 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off</span><a href="impressum.html">Impressum &amp; Datenschutz</a></footer>
+<script src="assets/marquee.js"></script>
+</body></html>

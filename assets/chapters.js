@@ -22,8 +22,8 @@
   var CHAPTERS = [
     { video: hall, from: 0, to: null, rate: 0.6 },
     { video: chip, from: 0.0, to: 7.6, rate: 1 },
-    { video: chip, from: 7.8, to: 13.6, rate: 1 },
-    { video: chip, from: 13.8, to: null, rate: 1 },
+    { video: chip, from: 7.8, to: 10.96, rate: 1 },
+    { video: chip, from: 11.16, to: null, rate: 1 },
   ];
 
   var active = -1;
