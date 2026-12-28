@@ -30,7 +30,7 @@ const LOW_POWER = window.innerWidth < 760 || (navigator.hardwareConcurrency || 8
 const VOID = 0x09090f;
 const IRIS = new THREE.Color(0.48, 0.44, 1.0); // #7b6fff
 const PHOTON = new THREE.Color(0.78, 0.96, 1.0); // #c8f5ff
-const EMBER = new THREE.Color(1.0, 0.42, 0.21); // #ff6b35
+const EMBER = new THREE.Color(0.09, 0.61, 0.49); // #179c7d
 
 const STRANDS = LOW_POWER ? 34 : 64;
 const AMP = 0.6;

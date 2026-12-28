@@ -4,8 +4,8 @@
   --photon-rgb: 200, 245, 255;
   --iris: #7b6fff;
   --iris-rgb: 123, 111, 255;
-  --ember: #ff6b35;
-  --ember-rgb: 255, 107, 53;
+  --ember: #179c7d;
+  --ember-rgb: 23, 156, 125;
   --surface: #111118;
   --ink: #e8e8f0;
   --ghost: #80809a;
@@ -1714,12 +1714,12 @@ button:focus-visible {
   --surface: #131821;
   --ink: #f3f5f7;
   --ghost: #9aa4b0;
-  --photon: #ff8a55;
-  --photon-rgb: 255, 138, 85;
-  --iris: #ff6a2b;
+  --photon: #3fc1a1;
+  --photon-rgb: 63, 193, 161;
+  --iris: #179c7d;
   --iris-rgb: 255, 255, 255;
-  --warm: #ff6a2b;
-  --on-warm: #160801;
+  --warm: #179c7d;
+  --on-warm: #03130f;
   --light: #eef1f4;
   --dark-ink: #10141a;
   --pad: clamp(1.25rem, 4.5vw, 4rem);
@@ -1776,7 +1776,7 @@ h1, h2, .hero-title, .display-h2, .footer-title, .ch-title, .member-name, .modal
   border-radius: 6px;
 }
 .book-btn, .bk-submit, .bk-chip[aria-pressed="true"] { background: var(--warm); border-color: var(--warm); color: var(--on-warm); }
-.book-btn:hover, .bk-submit:hover { background: #ff8a55; color: var(--on-warm); }
+.book-btn:hover, .bk-submit:hover { background: #3fc1a1; color: var(--on-warm); }
 
 .legal-subtitle { margin: 2.5rem 0 1rem; }
 
@@ -1825,7 +1825,7 @@ h1, h2, .hero-title, .display-h2, .footer-title, .ch-title, .member-name, .modal
 .h-watts hr { border: 0; height: 14px; border-radius: 3px; margin-top: 0.75rem; }
 .h-watts .is-dsp { background: var(--dark-ink); }
 .h-watts .is-lux { width: 5%; background: var(--warm); }
-.h-watts div:last-child strong { color: #c2410c; }
+.h-watts div:last-child strong { color: #0f6f59; }
 
 .h-path ol { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 3.5rem; }
 .h-path li { position: relative; border-top: 1px solid rgba(255, 255, 255, 0.22); padding: 1.5rem 2rem 0 0; }
@@ -1846,11 +1846,11 @@ h1, h2, .hero-title, .display-h2, .footer-title, .ch-title, .member-name, .modal
 .h-faces img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; filter: grayscale(1); transition: filter 0.3s; }
 .h-faces img:hover { filter: none; }
 
-.h-end { background: var(--warm); color: var(--on-warm); padding: clamp(4rem, 9vw, 8rem) var(--pad) 3rem; }
+.h-end { background: var(--light); color: var(--dark-ink); padding: clamp(4rem, 9vw, 8rem) var(--pad) 3rem; }
 .home .h-end h2 { font-size: clamp(min(2.6rem, 11vw), 8vw, 7.5rem); max-width: 11em; margin-bottom: 2.5rem; }
-.h-end .btn b, .h-end .btn i { background: var(--on-warm); color: #fff; }
+
 .h-end .affiliation { display: flex; justify-content: flex-start; align-items: center; gap: 1rem; margin-top: 4rem; }
-.h-end .affiliation-label { color: var(--on-warm); }
+.h-end .affiliation-label { color: var(--dark-ink); }
 .h-end .affiliation-logo { filter: brightness(0); opacity: 1; }
 .h-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem var(--pad); color: var(--ghost); font-size: 0.9rem; }
 

@@ -32,7 +32,7 @@
     xcvrBg:     "#0b1420",
     xcvrBrd:    "#c8f5ff",
     phGlow:     "#c8f5ff",
-    power:      "#ff6b35",
+    power:      "#179c7d",
   };
 
   /* ─── grid ─────────────────────────────────────────────────── */
@@ -263,7 +263,7 @@
 
     // 3 copies: red-shifted (ahead), main (neutral white), blue-shifted (behind)
     const copies = [
-      { dt:  phase * t * 0.8, perp: -spread, color: "#ffcca8", glow: "#ff8844", r: 3.0, oa: 0.72 },
+      { dt:  phase * t * 0.8, perp: -spread, color: "#b5ecdc", glow: "#3fc1a1", r: 3.0, oa: 0.72 },
       { dt:  0,               perp:  0,       color: "#ffffff",  glow: "#ffffff",  r: 4.5, oa: 0.90 },
       { dt: -phase * t * 0.8, perp: +spread, color: "#a8c8ff", glow: "#6688ff", r: 3.0, oa: 0.72 },
     ];
@@ -386,7 +386,7 @@
 
       // Top: distorted signal (3 chromatic waves)
       const dW = [
-        { color: "#ff8844", yOff: -pHalf * 0.25, phase:  0.9, amp: 0.28, freq: 8.5 },
+        { color: "#3fc1a1", yOff: -pHalf * 0.25, phase:  0.9, amp: 0.28, freq: 8.5 },
         { color: "#ffffff", yOff:  0,             phase:  0.0, amp: 0.38, freq: 7.0 },
         { color: "#6688ff", yOff: +pHalf * 0.25, phase: -0.9, amp: 0.28, freq: 9.2 },
       ];
@@ -455,7 +455,7 @@
         ctx.fillText("20W", cx + hs + fsPow * 0.2 + fsPow, chipCY + fsPow * 0.35);
         ctx.shadowBlur = 0;
         ctx.font = `500 ${Math.max(7, fsLabel * 0.85)}px "JetBrains Mono", monospace`;
-        ctx.fillStyle = "rgba(255,107,53,0.50)";
+        ctx.fillStyle = "rgba(23,156,125,0.50)";
         ctx.fillText("per link", cx + hs + fsPow * 0.2 + fsPow, chipCY + fsPow * 0.35 + fsLabel * 1.8);
       }
       if (ct > 0.001) {
@@ -529,7 +529,7 @@
     // ─── Left panel: distorted optical signal ───────────────────
     // 3 chromatic copies, spread vertically, each scrolling at same speed
     const dWaves = [
-      { color: "#ff8844", yOff: -panelH * 0.20, phase: 0.9,  amp: 0.30, freq: 8.5 },
+      { color: "#3fc1a1", yOff: -panelH * 0.20, phase: 0.9,  amp: 0.30, freq: 8.5 },
       { color: "#ffffff", yOff:  0,              phase: 0.0,  amp: 0.40, freq: 7.0 },
       { color: "#6688ff", yOff: +panelH * 0.20, phase: -0.9, amp: 0.30, freq: 9.2 },
     ];
@@ -621,7 +621,7 @@
       ctx.fillText("20W", cx, cy + hs + fsPow * 1.15);
       ctx.shadowBlur = 0;
       ctx.font = `500 ${Math.max(8, w * 0.0085)}px "JetBrains Mono", monospace`;
-      ctx.fillStyle = "rgba(255,107,53,0.55)";
+      ctx.fillStyle = "rgba(23,156,125,0.55)";
       ctx.fillText("per transceiver", cx, cy + hs + fsPow * 1.15 + fsLabel * 1.6);
     }
     if (ct > 0.001) {
