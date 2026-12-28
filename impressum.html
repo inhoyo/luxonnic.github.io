@@ -11,29 +11,22 @@
   />
   <link rel="icon" type="image/png" href="assets/luxonnic_icon.png" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
 
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <nav class="nav">
-    <a class="wordmark" href="index.html"
-      ><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC"
-    /></a>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="index.html"><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC" /></a>
     <div class="nav-right">
       <a class="nav-link" href="solution.html">Solution</a>
       <a class="nav-link" href="about.html">About</a>
+      <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
     </div>
   </nav>
 
   <main class="legal">
-    <p class="eyebrow-mono">LEGAL · IMPRESSUM</p>
+    <p class="eyebrow-mono">Legal · Impressum</p>
     <h1 class="display-h2 legal-title">Impressum</h1>
 
     <div class="legal-rule"></div>
@@ -53,6 +46,54 @@
       <p>
         Hinweis: LUXONNIC befindet sich in der Gründungsphase. Eine GmbH
         wird derzeit vorbereitet.
+      </p>
+
+      <h2 class="legal-subtitle" id="datenschutz">Datenschutz: Besuch dieser Website</h2>
+
+      <p>
+        Verantwortlich für die Datenverarbeitung ist In-Ho Baek (Kontakt siehe oben).
+      </p>
+
+      <p>
+        Hosting: Diese Website wird über GitHub Pages bereitgestellt (GitHub, Inc., USA).
+        Beim Aufruf einer Seite verarbeitet GitHub technisch notwendige Daten, insbesondere
+        Ihre IP-Adresse, unter anderem in Server-Protokollen aus Sicherheitsgründen.
+      </p>
+
+      <p>
+        Externe Programmbibliotheken: Einige Seiten laden Skripte und Stylesheets für
+        Animationen und Scroll-Effekte vom Dienst jsDelivr (cdn.jsdelivr.net). Dabei
+        überträgt Ihr Browser Ihre IP-Adresse an diesen Dienst. Die Schriftarten liegen
+        auf dieser Website selbst; dafür wird keine Verbindung zu Dritten aufgebaut.
+      </p>
+
+      <p>
+        Terminkalender von Mahdi Kaveh: Die Seite „Book 30 minutes with Mahdi“ bindet die
+        Terminplanung von Google Kalender ein (Google Ireland Limited, Dublin, bzw. Google
+        LLC, USA). Schon beim Öffnen dieser Seite verbindet sich Ihr Browser mit Google,
+        überträgt Ihre IP-Adresse, und Google kann Cookies setzen. Wenn Sie dort buchen,
+        verarbeitet Google die von Ihnen eingegebenen Angaben, und wir erhalten sie zur
+        Terminvereinbarung.
+      </p>
+
+      <p>
+        Kontakt per E-Mail: Wenn Sie uns schreiben, verarbeiten wir Ihre Angaben, um Ihre
+        Anfrage zu beantworten.
+      </p>
+
+      <p>
+        Speicher im Browser: Damit die Startanimation nur einmal pro Sitzung läuft, wird
+        ein Eintrag im Sitzungsspeicher (sessionStorage) Ihres Browsers gesetzt. Er wird
+        nicht an uns übertragen und beim Schließen des Tabs gelöscht (§ 25 Abs. 2 Nr. 2
+        TDDDG). Eine eigene Reichweitenmessung findet nicht statt.
+      </p>
+
+      <p>
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer
+        sicheren, funktionsfähigen Website und an der Beantwortung von Anfragen). Bei
+        Datenübermittlungen in die USA stützen sich die Anbieter nach eigenen Angaben
+        unter anderem auf das EU-US Data Privacy Framework oder auf
+        Standardvertragsklauseln. Ihre Rechte sind am Ende dieser Seite beschrieben.
       </p>
 
       <h2 class="legal-subtitle" id="terminbuchung">Datenschutz: Online-Terminbuchung</h2>
@@ -83,14 +124,9 @@
     <h2 class="footer-title">Light moves faster<br />than electricity.</h2>
     <div class="footer-bar">
       © 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off ·
-      <a href="impressum.html">Impressum</a><img
-        class="visit-mark"
-        src="https://visitor-badge.laobi.icu/badge?page_id=luxonnic-hhi-site.impressum"
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-      />
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
     </div>
   </footer>
+  <script src="assets/buttons.js"></script>
 </body>
 </html>

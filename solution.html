@@ -11,13 +11,7 @@
   />
   <link rel="icon" type="image/png" href="assets/luxonnic_icon.png" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
 
   <!-- Three.js for the 3D light fields (pinned version, jsDelivr only) -->
   <script type="importmap">
@@ -44,16 +38,15 @@
     <p id="intro-tagline" class="intro-tagline">
       We form intelligence with light.
     </p>
-    <button id="intro-skip" type="button">Skip ↓</button>
+    <button id="intro-skip" type="button">Skip</button>
   </div>
 
-  <nav class="nav">
-    <a class="wordmark" href="index.html"
-      ><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC"
-    /></a>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="index.html"><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC" /></a>
     <div class="nav-right">
-      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="solution.html" aria-current="page">Solution</a>
       <a class="nav-link" href="about.html">About</a>
+      <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
     </div>
   </nav>
 
@@ -69,7 +62,7 @@
       </p>
     </div>
     <div class="scroll-cue" aria-hidden="true"></div>
-    <a class="hero-news-cue" href="index.html#news">News ↓</a>
+    <a class="hero-news-cue" href="index.html#news">News</a>
   </section>
 
   <section class="chapters" id="chapters" aria-label="From datacenter to transceiver: DSP versus LUXONNIC">
@@ -100,22 +93,22 @@
 
       <div class="chapters-copy">
         <article class="ch-copy is-active">
-          <span class="eyebrow-mono">01 · The link</span>
+          <span class="eyebrow-mono">The link</span>
           <h2 class="ch-title">Every AI factory runs on light.</h2>
           <p class="ch-line">Thousands of GPUs, wired together by optical transceivers.</p>
         </article>
         <article class="ch-copy">
-          <span class="eyebrow-mono">02 · The DSP</span>
+          <span class="eyebrow-mono">The DSP</span>
           <h2 class="ch-title">Inside, a DSP cleans the signal.</h2>
           <p class="ch-line">It works, but it burns the power budget.</p>
         </article>
         <article class="ch-copy">
-          <span class="eyebrow-mono">03 · Without it</span>
+          <span class="eyebrow-mono">Without it</span>
           <h2 class="ch-title">Take it out, and the signal stays distorted.</h2>
           <p class="ch-line">Fast links need equalization. Something has to do it.</p>
         </article>
         <article class="ch-copy">
-          <span class="eyebrow-mono">04 · LUXONNIC</span>
+          <span class="eyebrow-mono">LUXONNIC</span>
           <h2 class="ch-title">A photonic chip cleans it in light.</h2>
           <p class="ch-line">The same clean signal, at under 1&nbsp;W.</p>
         </article>
@@ -129,13 +122,12 @@
 
   <section class="split-section">
     <div class="text-col" data-scroll data-scroll-speed="0.05">
-      <span class="eyebrow-mono reveal">WHY NOW</span>
+      <span class="eyebrow-mono reveal">Why now</span>
       <h2 class="display-h2 reveal" style="--reveal-delay: 0.08s">
         AI factories are hitting a power wall.
       </h2>
       <p class="section-body reveal" style="--reveal-delay: 0.16s">
-        Transceivers already draw up to 40 MW per facility, and their DSPs
-        get hungrier with every bandwidth step.
+        Transceiver DSPs get hungrier with every bandwidth step.
       </p>
     </div>
         <div class="chip-stage reveal" data-station="power" style="--reveal-delay: 0.1s">
@@ -147,7 +139,7 @@
 
   <section class="split-section">
     <div class="text-col" data-scroll data-scroll-speed="0.05">
-      <span class="eyebrow-mono reveal">HOW IT WORKS</span>
+      <span class="eyebrow-mono reveal">How it works</span>
       <h2 class="display-h2 reveal" style="--reveal-delay: 0.08s">
         A neural network built from light itself.
       </h2>
@@ -199,12 +191,7 @@
 
   <footer class="footer-cta">
     <h2 class="footer-title reveal">Light moves faster<br />than electricity.</h2>
-    <a
-      class="footer-cta-link reveal"
-      style="--reveal-delay: 0.1s"
-      href="mailto:luxonnic@hhi.fraunhofer.de"
-      >Get in Touch</a
-    >
+    <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
 
     <div class="affiliation reveal">
       <span class="affiliation-label">Part of the</span>
@@ -226,7 +213,7 @@
 
     <div class="footer-bar">
       © 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off ·
-      <a href="impressum.html">Impressum</a>
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
     </div>
   </footer>
 
@@ -240,5 +227,6 @@
   <script src="assets/reel.js"></script>
   <script src="assets/stations-models.js"></script>
   <script src="assets/world3d.js"></script>
+  <script src="assets/buttons.js"></script>
 </body>
 </html>

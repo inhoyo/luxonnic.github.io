@@ -11,13 +11,7 @@
   />
   <link rel="icon" type="image/png" href="assets/luxonnic_icon.png" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
 
   <!-- Three.js for the 3D light fields (pinned version, jsDelivr only) -->
   <script type="importmap">
@@ -32,20 +26,19 @@
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <nav class="nav">
-    <a class="wordmark" href="index.html"
-      ><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC"
-    /></a>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="index.html"><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC" /></a>
     <div class="nav-right">
       <a class="nav-link" href="solution.html">Solution</a>
-      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html" aria-current="page">About</a>
+      <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
     </div>
   </nav>
 
   <header class="page-hero">
     <div class="fiber-bg" aria-hidden="true"></div>
     <div class="hero-content" style="align-items: flex-start">
-      <p class="eyebrow-mono reveal">ORIGIN</p>
+      <p class="eyebrow-mono reveal">Origin</p>
       <h1 class="hero-title reveal" style="--reveal-delay: 0.08s">
         Born at<br />Fraunhofer HHI.
       </h1>
@@ -61,8 +54,8 @@
 
   <section class="team">
     <div class="team-header reveal">
-      <span class="eyebrow-mono">FOUNDING TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
+      <span class="eyebrow-mono">Founding team</span>
+      <span class="eyebrow-mono">Berlin</span>
     </div>
     <div class="team-grid">
       <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-inho.jpg">
@@ -78,7 +71,7 @@
             Baden-Württemberg Scholar · University Lecturer since 2022 · Best Student
             Paper Award, OECC 2026
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Scientist at Fraunhofer HHI in the Photonic Networks &amp; Systems
             department, formerly specializing in THz wireless communications,
@@ -107,7 +100,7 @@
             Wireless Telecom · Fraunhofer HHI Researcher · Neuromorphic
             Computing &amp; ML
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Research Associate in neuromorphic photonics at Fraunhofer HHI. His research focuses on photonic neural networks and reservoir computing with PICs for optical signal processing. Co-author on relevant publications in demonstrations of photonic reservoir computing for signal processing. Active contributor to national and international projects. Holds dual M.Sc. degrees in Electronic Engineering from K. N. Toosi University of Technology (Tehran) and BHT Berlin.
           </div>
@@ -121,7 +114,7 @@
           <p class="member-bio">
             Third founding team member · Details to be announced
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Operating in stealth mode for now. Full bio coming soon.
           </div>
@@ -132,8 +125,8 @@
 
   <section class="team">
     <div class="team-header reveal">
-      <span class="eyebrow-mono">CORE TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
+      <span class="eyebrow-mono">Core team</span>
+      <span class="eyebrow-mono">Berlin</span>
     </div>
     <div class="team-grid">
       <div class="member reveal" role="button" tabindex="0">
@@ -142,7 +135,7 @@
           <h3 class="member-name">Stealth</h3>
           <p class="member-role">Lead Photonic Design Engineer</p>
           <p class="member-bio">Joining the team · Details to be announced</p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Operating in stealth mode for now. Full bio coming soon.
           </div>
@@ -156,7 +149,7 @@
           <p class="member-bio">
             Communications · Marketing · Business development
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Junior Marketing Specialist at LUXONNIC, supporting communications, marketing, and business development as the company builds its public identity from the ground up. Working student alongside their studies in Kultur und Technik (Culture and Technology) at TU Berlin, focusing on science communication, media structures, and translating complex research for non-specialist audiences. Brings experience as a tutor and educational program organizer, with hands-on skills in LinkedIn strategy, content creation, and visual design for pitch decks and presentations. Completed a Summer School in Psycholinguistics at Utrecht University and holds a strong interest in AI infrastructure and B2B markets. Fluent in German, English, Ukrainian, and Russian, and is currently teaching herself Korean out of curiosity.
           </div>
@@ -174,7 +167,7 @@
             B.Sc. EE cand., TU Berlin · Silicon Photonics Thesis · Hackathon
             Champion (Nokia, TRMNL, Huawei)
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Electrical Engineering student at TU Berlin, specializing in microelectronics and information systems, with a thesis on multi-mode interference couplers for ultra-low-loss silicon nitride photonic integrated circuits, which sits squarely in LUXONNIC's wheelhouse. Previously a Working Student Fullstack Engineer at Native Research GmbH, building AI orchestration and RAG retrieval pipelines, and has shipped flight software for the Innocube satellite as part of the SIERRA project. A serial hackathon winner: 1st place at the AI × TRMNL Hackathon, top 5% among 800+ participants at the Nokia FPGA Hackathon in Krakow, and a top-10 finish at Huawei's Tech Arena in Stockholm. Outside the lab, hosts music events at TU Berlin and has been teaching himself new tools out of curiosity since he built his first 3D models as a teenager chasing a ball-rolling video game.
           </div>
@@ -187,8 +180,8 @@
 
   <section class="team supporting-team">
     <div class="team-header reveal">
-      <span class="eyebrow-mono">EXTENDED TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
+      <span class="eyebrow-mono">Extended team</span>
+      <span class="eyebrow-mono">Berlin</span>
     </div>
     <div class="team-grid">
       <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-prerana.jpg">
@@ -200,7 +193,7 @@
             Brand &amp; design systems · Matter and Meaning newsletter ·
             M.A. Weißensee Academy of Art Berlin
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Visual designer at Fraunhofer Heinrich Hertz Institute, where the work covers the visual identity for research initiatives and funded projects: logos, branding systems, key visuals, pitch decks, and communication materials for conferences and trade fairs. Turns complex research in AI, photonics, and 5G/6G into visuals a non-specialist can follow, and maintains the institute's design system together with developers.
 
@@ -218,7 +211,7 @@ M.A. from Weißensee Academy of Art Berlin and B.A. in Textile Science and Desig
           <p class="member-bio">
             Go-to-market · Customer development · Venture building
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
 Sarah Nasution works on venture building in the Innovation &amp; Entrepreneurship programme at ESMT Berlin, with a BSc in Physics from Institut Teknologi Bandung. The focus is on taking products from zero to market: customer discovery, positioning, outbound sequences, and go-to-market ownership from the first ideal customer profile to early distribution. Currently building an AI-native venture for production houses through ESMT's Summer Entrepreneurship Programme.
 
@@ -234,7 +227,7 @@ Earlier work includes go-to-market strategy for WeekOne, a seed-stage HR tech Sa
           <p class="member-bio">
             Strategy &amp; business operations · Go-to-market · Venture consulting
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
 Vaibhav Jain focuses on Innovation &amp; Entrepreneurship at ESMT Berlin, with a Bachelor of Business Administration in Entrepreneurship and Family Business Management from NMIMS Mumbai. Over three years of experience in startup growth, strategy, and operations, with a focus on B2B sales and go-to-market work.
 
@@ -252,7 +245,7 @@ In Berlin, led community growth for an early-stage platform, onboarding more tha
           <p class="member-bio">
             Founder, LY · Go-to-market &amp; sales · Tax and consulting background
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
 Georgios Zelenitsas is the founder of LY, a digital loyalty product for independent gastro businesses that replaces paper stamp cards and gives owners real customer data. Ran customer discovery with café owners and their guests, then designed and piloted the MVP across three venues to test retention. Now owns go-to-market and sales, building the outreach pipeline for venues across Berlin. Also part of the Innovation &amp; Entrepreneurship programme at ESMT Berlin.
 
@@ -265,8 +258,8 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
 
   <section class="team">
     <div class="team-header reveal">
-      <span class="eyebrow-mono">ADVISORY BOARD</span>
-      <span class="eyebrow-mono">BERLIN</span>
+      <span class="eyebrow-mono">Advisory board</span>
+      <span class="eyebrow-mono">Berlin</span>
     </div>
     <div class="team-grid">
       <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-robert.jpg">
@@ -279,7 +272,7 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
             High-Speed Coherent Optical Systems · Real-Time DSP
             Implementation · OFC Technical Program Committee
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Senior Scientist at Fraunhofer HHI's Photonic Networks and Systems department, where he has been part of the scientific staff since 2010. His expertise spans the design and implementation of high-speed coherent fiber-optical systems, with a particular focus on digital signal processing and its real-time implementation, the very domain LUXONNIC's photonic neural processor is built to transform. Holds Dipl.-Ing. and Dr.-Ing. degrees in electrical engineering from TU Berlin (2006, 2011), with a research stint at École Nationale Supérieure des Télécommunications, Paris. Member of the Technical Program Committee of the Optical Fiber Communication Conference (OFC).
           </div>
@@ -295,7 +288,7 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
             Submarine &amp; Core Systems Group · Deputy Department Head ·
             German Physical Society Member
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             One of Europe's most recognized faces in high-speed optical transmission. Dr. rer. nat. in physics from TU Berlin (2004), with 25+ years at Fraunhofer HHI where he heads the Submarine & Core Systems group and serves as Deputy Head of the Photonic Networks & Systems department. Author and co-author of over 450 peer-reviewed papers spanning coherent fiber-optic systems, THz wireless communications, and optical signal processing. Member of the German Physical Society (DPG).
           </div>
@@ -311,7 +304,7 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
             Photonic Networks &amp; Systems, Fraunhofer HHI · Co-Founder
             &amp; former CTO, VPI Systems
           </p>
-          <span class="member-more">View Profile →</span>
+          <span class="member-more">View Profile</span>
           <div class="member-detail" hidden>
             Full professor for Photonic Communication Systems at TU Berlin and Head of the Photonic Networks and Systems department at Fraunhofer HHI, where he has been since 1995. In 1997, he co-founded VPI Systems Inc. (formerly Broadband Network Design GmbH) and served as CTO, leading the development of physical-layer design software for optical networks and driving research collaborations with Sprint, AT&T, and the European Union. VPI Systems grew into a globally recognized industry standard and was subsequently acquired by Keysight Technologies. Holds Dr.-Ing. and Dipl.-Ing. degrees in Electrical Engineering from TU Ilmenau and an MBA from RWTH Aachen.
           </div>
@@ -322,8 +315,8 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
 
   <section class="languages" id="languages" aria-label="Languages spoken">
     <div class="team-header reveal">
-      <span class="eyebrow-mono">LANGUAGES SPOKEN</span>
-      <span class="eyebrow-mono">INTERNATIONAL TEAM</span>
+      <span class="eyebrow-mono">Languages spoken</span>
+      <span class="eyebrow-mono">International team</span>
     </div>
     <ul class="lang-tags">
       <li class="lang-tag reveal">English</li>
@@ -356,11 +349,7 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
   </div>
 
   <footer class="footer-cta">
-    <a
-      class="footer-cta-link reveal"
-      href="mailto:luxonnic@hhi.fraunhofer.de"
-      >Get in Touch</a
-    >
+    <a class="btn" href="mailto:luxonnic@hhi.fraunhofer.de"><b>Get in touch</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
 
     <div class="affiliation reveal">
       <span class="affiliation-label">Part of the</span>
@@ -382,7 +371,7 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
 
     <div class="footer-bar">
       © 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off ·
-      <a href="impressum.html">Impressum</a>
+      <a href="impressum.html">Impressum &amp; Datenschutz</a>
     </div>
   </footer>
 
@@ -391,5 +380,6 @@ Before ESMT, worked in tax and consulting: an internship in the tax certificate 
   <script src="assets/reveal.js"></script>
   <script src="assets/member-modal.js"></script>
   <script src="assets/waves3d.js"></script>
+  <script src="assets/buttons.js"></script>
 </body>
 </html>
