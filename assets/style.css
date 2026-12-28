@@ -4,8 +4,8 @@
   --photon-rgb: 200, 245, 255;
   --iris: #7b6fff;
   --iris-rgb: 123, 111, 255;
-  --ember: #179c7d;
-  --ember-rgb: 23, 156, 125;
+  --ember: #cfd8e3;
+  --ember-rgb: 207, 216, 227;
   --surface: #111118;
   --ink: #e8e8f0;
   --ghost: #80809a;
@@ -1710,16 +1710,16 @@ button:focus-visible {
 /* ==== Theme: flat dark and light grounds, one warm accent, squared controls ==== */
 
 :root {
-  --void: #0b0e13;
+  --void: #07090b;
   --surface: #131821;
   --ink: #f3f5f7;
   --ghost: #9aa4b0;
-  --photon: #3fc1a1;
-  --photon-rgb: 63, 193, 161;
-  --iris: #179c7d;
+  --photon: #aab6c5;
+  --photon-rgb: 170, 182, 197;
+  --iris: #ffffff;
   --iris-rgb: 255, 255, 255;
-  --warm: #179c7d;
-  --on-warm: #03130f;
+  --warm: #ffffff;
+  --on-warm: #07090b;
   --light: #eef1f4;
   --dark-ink: #10141a;
   --pad: clamp(1.25rem, 4.5vw, 4rem);
@@ -1776,7 +1776,7 @@ h1, h2, .hero-title, .display-h2, .footer-title, .ch-title, .member-name, .modal
   border-radius: 6px;
 }
 .book-btn, .bk-submit, .bk-chip[aria-pressed="true"] { background: var(--warm); border-color: var(--warm); color: var(--on-warm); }
-.book-btn:hover, .bk-submit:hover { background: #3fc1a1; color: var(--on-warm); }
+.book-btn:hover, .bk-submit:hover { background: #cfd6de; color: var(--on-warm); }
 
 .legal-subtitle { margin: 2.5rem 0 1rem; }
 
@@ -1868,3 +1868,11 @@ h1, h2, .hero-title, .display-h2, .footer-title, .ch-title, .member-name, .modal
 }
 
 .h-end .affiliation { flex-direction: row; flex-wrap: wrap; align-items: center; }
+
+/* one round white button, as on the home page */
+.btn, .nav .btn { --h: 2.9rem; gap: 0; }
+.btn b { padding: 0 1.4rem; border-radius: 99px; translate: none !important; }
+.btn i { display: none; }
+.btn:hover b { background: #cfd6de; }
+.nav-right { border: 0; padding: 0; gap: 0.75rem; }
+.nav-link, .book-btn, .bk-submit, .bk-chip { border-radius: 99px; }
