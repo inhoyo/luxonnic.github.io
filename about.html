@@ -1,389 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>document.documentElement.classList.add("js");</script>
-  <meta charset="UTF-8" />
-  <title>LUXONNIC: About</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="LUXONNIC's photonic neural processor: a programmable photonic neural network built by a founding team from Fraunhofer HHI."
-  />
-  <link rel="icon" type="image/png" href="assets/luxonnic_icon.png" />
-
-  <!-- Google Fonts -->
-  <link rel="stylesheet" href="assets/fonts/fonts.css" />
-
-  <!-- Three.js for the 3D light fields (pinned version, jsDelivr only) -->
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-      }
-    }
-  </script>
-
-  <link rel="stylesheet" href="assets/about.css" />
+<meta charset="utf-8">
+<title>Luxonnic: About</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The team behind Luxonnic, a Fraunhofer HHI spin-off in the making.">
+<meta name="theme-color" content="#090910">
+<link rel="canonical" href="https://luxonnic.com/about.html">
+<meta property="og:title" content="Luxonnic: About">
+<meta property="og:description" content="The team behind Luxonnic, a Fraunhofer HHI spin-off in the making.">
+<meta property="og:url" content="https://luxonnic.com/about.html">
+<meta property="og:image" content="https://luxonnic.com/assets/luxonnicore-zoom-poster.jpg">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <nav class="nav">
-    <a class="wordmark" href="index.html"
-      ><img class="wordmark-logo" src="assets/luxonnic_logo_curvedL_white.svg" alt="LUXONNIC"
-    /></a>
-    <div class="nav-right">
-      <a class="nav-link" href="index.html">Home</a>
-    </div>
-  </nav>
-
-  <header class="page-hero">
-    <div class="fiber-bg" aria-hidden="true"></div>
-    <div class="hero-content" style="align-items: flex-start">
-      <p class="eyebrow-mono reveal">ORIGIN</p>
-      <h1 class="hero-title reveal" style="--reveal-delay: 0.08s">
-        Born at<br />Fraunhofer HHI.
-      </h1>
-      <p class="subhead reveal" style="--reveal-delay: 0.16s">
-        LUXONNIC is a spin-off in the making from the Photonic Networks and
-        Systems department at Fraunhofer Heinrich Hertz Institute, one of
-        Europe's leading communications research institutes. The founding
-        team is still rooted there, building the photonic neural processor on the institute's deep
-        expertise in photonics and signal processing.
-      </p>
-    </div>
-  </header>
-
-  <section class="team">
-    <div class="team-header reveal">
-      <span class="eyebrow-mono">FOUNDING TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
-    </div>
-    <div class="team-grid">
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-inho.jpg">
-        <div class="member-aside">
-          <div class="member-photo"><img src="assets/team-inho.jpg" alt="" loading="lazy" /></div>
-          <a class="book-btn" href="book-inho.html" aria-label="Book 30 minutes with Dr. In-Ho Baek">Book 30 min</a>
-        </div>
-        <div class="member-body">
-          <h3 class="member-name">Dr. In-Ho Baek</h3>
-          <p class="member-role">Co-Founder · CEO</p>
-          <p class="member-bio">
-            Dr.-Ing., TU Berlin · M.Sc. and B.Sc., KIT and KAIST ·
-            Baden-Württemberg Scholar · University Lecturer since 2022 · Best Student
-            Paper Award, OECC 2026
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Scientist at Fraunhofer HHI in the Photonic Networks &amp; Systems
-            department, formerly specializing in THz wireless communications,
-            probabilistic constellation shaping, and real-time DSP. Holds a
-            world record in 300 GHz dual-polarization THz transmission: 221.5 Gb/s over 500 m, the longest-range, highest-capacity
-            THz link demonstrated at this frequency band. Dr.-Ing. from TU Berlin, M.Sc. and B.Sc. from KIT (Karlsruhe), Baden-Württemberg
-            Scholar,  KAIST exchange student, lecturer at Berlin Universities since 2022, and winner of the Best
-            Student Paper Award at OECC 2026. Invited lecturer at
-            Seoul National University (2026). Active in Korean–German
-            R&amp;D partnership strategy spanning TIPA, Horizon Europe, and
-            bilateral instruments.
-            Reviewer for leading IEEE journals in photonics and wireless communications.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-mahdi.jpg">
-        <div class="member-aside">
-          <div class="member-photo"><img src="assets/team-mahdi.jpg" alt="" loading="lazy" /></div>
-          <a class="book-btn" href="book-mahdi.html" aria-label="Book 30 minutes with Mahdi Kaveh">Book 30 min</a>
-        </div>
-        <div class="member-body">
-          <h3 class="member-name">Mahdi Kaveh</h3>
-          <p class="member-role">Co-Founder · CTO</p>
-          <p class="member-bio">
-            Dual M.Sc., K. N. Toosi University &amp; BHT Berlin · 9+ Years in
-            Wireless Telecom · Fraunhofer HHI Researcher · Neuromorphic
-            Computing &amp; ML
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Research Associate in neuromorphic photonics at Fraunhofer HHI. His research focuses on photonic neural networks and reservoir computing with PICs for optical signal processing. Co-author on relevant publications in demonstrations of photonic reservoir computing for signal processing. Active contributor to national and international projects. Holds dual M.Sc. degrees in Electronic Engineering from K. N. Toosi University of Technology (Tehran) and BHT Berlin.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0">
-        <div class="member-photo member-photo--pending" aria-hidden="true"></div>
-        <div class="member-body">
-          <h3 class="member-name">Stealth</h3>
-          <p class="member-role">Co-Founder · CCO</p>
-          <p class="member-bio">
-            Third founding team member · Details to be announced
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Operating in stealth mode for now. Full bio coming soon.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="team">
-    <div class="team-header reveal">
-      <span class="eyebrow-mono">CORE TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
-    </div>
-    <div class="team-grid">
-      <div class="member reveal" role="button" tabindex="0">
-        <div class="member-photo member-photo--pending" aria-hidden="true"></div>
-        <div class="member-body">
-          <h3 class="member-name">Stealth</h3>
-          <p class="member-role">Lead Photonic Design Engineer</p>
-          <p class="member-bio">Joining the team · Details to be announced</p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Operating in stealth mode for now. Full bio coming soon.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-mariia.jpg">
-        <div class="member-photo"><img src="assets/team-mariia.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Mariia Sokolova</h3>
-          <p class="member-role">Junior Marketing Specialist</p>
-          <p class="member-bio">
-            Communications · Marketing · Business development
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Junior Marketing Specialist at LUXONNIC, supporting communications, marketing, and business development as the company builds its public identity from the ground up. Working student alongside their studies in Kultur und Technik (Culture and Technology) at TU Berlin, focusing on science communication, media structures, and translating complex research for non-specialist audiences. Brings experience as a tutor and educational program organizer, with hands-on skills in LinkedIn strategy, content creation, and visual design for pitch decks and presentations. Completed a Summer School in Psycholinguistics at Utrecht University and holds a strong interest in AI infrastructure and B2B markets. Fluent in German, English, Ukrainian, and Russian, and is currently teaching herself Korean out of curiosity.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-shuhan.jpg">
-        <div class="member-photo"><img src="assets/team-shuhan.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Shuhan Miao</h3>
-          <p class="member-role">
-            Working Student · Photonic Devices &amp; Optical Communications
-            Engineering
-          </p>
-          <p class="member-bio">
-            B.Sc. EE cand., TU Berlin · Silicon Photonics Thesis · Hackathon
-            Champion (Nokia, TRMNL, Huawei)
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Electrical Engineering student at TU Berlin, specializing in microelectronics and information systems, with a thesis on multi-mode interference couplers for ultra-low-loss silicon nitride photonic integrated circuits, which sits squarely in LUXONNIC's wheelhouse. Previously a Working Student Fullstack Engineer at Native Research GmbH, building AI orchestration and RAG retrieval pipelines, and has shipped flight software for the Innocube satellite as part of the SIERRA project. A serial hackathon winner: 1st place at the AI × TRMNL Hackathon, top 5% among 800+ participants at the Nokia FPGA Hackathon in Krakow, and a top-10 finish at Huawei's Tech Arena in Stockholm. Outside the lab, hosts music events at TU Berlin and has been teaching himself new tools out of curiosity since he built his first 3D models as a teenager chasing a ball-rolling video game.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="team-divider" />
-
-  <section class="team supporting-team">
-    <div class="team-header reveal">
-      <span class="eyebrow-mono">EXTENDED TEAM</span>
-      <span class="eyebrow-mono">BERLIN</span>
-    </div>
-    <div class="team-grid">
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-prerana.jpg">
-        <div class="member-photo"><img src="assets/team-prerana.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Prerana Maheshwari</h3>
-          <p class="member-role">Visual Designer, Fraunhofer HHI</p>
-          <p class="member-bio">
-            Brand &amp; design systems · Matter and Meaning newsletter ·
-            M.A. Weißensee Academy of Art Berlin
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Visual designer at Fraunhofer Heinrich Hertz Institute, where the work covers the visual identity for research initiatives and funded projects: logos, branding systems, key visuals, pitch decks, and communication materials for conferences and trade fairs. Turns complex research in AI, photonics, and 5G/6G into visuals a non-specialist can follow, and maintains the institute's design system together with developers.
-
-Before joining Fraunhofer, ran the design studio Matter and Meaning for five years, delivering brand identity, UX research, and websites for clients. The Matter and Meaning newsletter on hardware, design, and innovation is still active. Earlier roles include motion and print design at Fraunhofer IPK and growth and brand design at the AR startup Scenery, where demos for Apple Vision Pro were produced.
-
-M.A. from Weißensee Academy of Art Berlin and B.A. in Textile Science and Design from the National Institute of Fashion Technology, India. Supporting LUXONNIC on its visual identity and communication.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-sarah.jpg">
-        <div class="member-photo"><img src="assets/team-sarah.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Sarah Nasution</h3>
-          <p class="member-role">Innovation &amp; Entrepreneurship, ESMT Berlin</p>
-          <p class="member-bio">
-            Go-to-market · Customer development · Venture building
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-Sarah Nasution works on venture building in the Innovation &amp; Entrepreneurship programme at ESMT Berlin, with a BSc in Physics from Institut Teknologi Bandung. The focus is on taking products from zero to market: customer discovery, positioning, outbound sequences, and go-to-market ownership from the first ideal customer profile to early distribution. Currently building an AI-native venture for production houses through ESMT's Summer Entrepreneurship Programme.
-
-Earlier work includes go-to-market strategy for WeekOne, a seed-stage HR tech SaaS, where positioning and messaging were built for enterprise compliance buyers. Co-founded the fashion brand Foldra Co., where paid campaign testing and community-led repeat purchases contributed to around 30% monthly sales growth. Known for turning technical product complexity into clear market narratives.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-vaibhav.jpg">
-        <div class="member-photo"><img src="assets/team-vaibhav.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Vaibhav Jain</h3>
-          <p class="member-role">Innovation &amp; Entrepreneurship, ESMT Berlin</p>
-          <p class="member-bio">
-            Strategy &amp; business operations · Go-to-market · Venture consulting
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-Vaibhav Jain focuses on Innovation &amp; Entrepreneurship at ESMT Berlin, with a Bachelor of Business Administration in Entrepreneurship and Family Business Management from NMIMS Mumbai. Over three years of experience in startup growth, strategy, and operations, with a focus on B2B sales and go-to-market work.
-
-As Strategy &amp; Business Operations Associate in India, managed the sales cycles for more than ten enterprise clients in oil &amp; gas, power, and manufacturing. Drove 20% year-on-year revenue growth by entering three new verticals (pharma, smart cities, and water treatment) and grew the qualified inbound pipeline by 40%.
-
-In Berlin, led community growth for an early-stage platform, onboarding more than 50 members from scratch, and completed venture consulting projects with ESMT and the Vali Venture Club: market and ecosystem research for a defense technology startup, and KPI frameworks and dashboards for a digitalisation startup. Uses AI tools to speed up research and operations, and is interested in product development, company building, and tech-enabled business transformation.
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-georgios.jpg">
-        <div class="member-photo"><img src="assets/team-georgios.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Georgios Zelenitsas</h3>
-          <p class="member-role">Innovation &amp; Entrepreneurship, ESMT Berlin</p>
-          <p class="member-bio">
-            Founder, LY · Go-to-market &amp; sales · Tax and consulting background
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-Georgios Zelenitsas is the founder of LY, a digital loyalty product for independent gastro businesses that replaces paper stamp cards and gives owners real customer data. Ran customer discovery with café owners and their guests, then designed and piloted the MVP across three venues to test retention. Now owns go-to-market and sales, building the outreach pipeline for venues across Berlin. Also part of the Innovation &amp; Entrepreneurship programme at ESMT Berlin.
-
-Before ESMT, worked in tax and consulting: an internship in the tax certificate department of PwC in Athens, supporting cross-border M&amp;A and tax structuring for Greek and international clients. Holds a BBA from the University of Piraeus and won the Start Up University of Piraeus competition and the ICAEW Business Challenge 2022.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="team">
-    <div class="team-header reveal">
-      <span class="eyebrow-mono">ADVISORY BOARD</span>
-      <span class="eyebrow-mono">BERLIN</span>
-    </div>
-    <div class="team-grid">
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-robert.jpg">
-        <div class="member-photo"><img src="assets/team-robert.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Dr. Robert Elschner</h3>
-          <p class="member-role">Technical &amp; Scientific Advisor</p>
-          <p class="member-bio">
-            Dipl.-Ing. &amp; Dr.-Ing., TU Berlin · Fraunhofer HHI Since 2010 ·
-            High-Speed Coherent Optical Systems · Real-Time DSP
-            Implementation · OFC Technical Program Committee
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Senior Scientist at Fraunhofer HHI's Photonic Networks and Systems department, where he has been part of the scientific staff since 2010. His expertise spans the design and implementation of high-speed coherent fiber-optical systems, with a particular focus on digital signal processing and its real-time implementation, the very domain LUXONNIC's photonic neural processor is built to transform. Holds Dipl.-Ing. and Dr.-Ing. degrees in electrical engineering from TU Berlin (2006, 2011), with a research stint at École Nationale Supérieure des Télécommunications, Paris. Member of the Technical Program Committee of the Optical Fiber Communication Conference (OFC).
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-colja.jpg">
-        <div class="member-photo"><img src="assets/team-colja.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Dr. Colja Schubert</h3>
-          <p class="member-role">Strategic Scientific Advisor</p>
-          <p class="member-bio">
-            Dr. rer. nat., TU Berlin · Fraunhofer HHI Since 2000 · Head of
-            Submarine &amp; Core Systems Group · Deputy Department Head ·
-            German Physical Society Member
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            One of Europe's most recognized faces in high-speed optical transmission. Dr. rer. nat. in physics from TU Berlin (2004), with 25+ years at Fraunhofer HHI where he heads the Submarine & Core Systems group and serves as Deputy Head of the Photonic Networks & Systems department. Author and co-author of over 450 peer-reviewed papers spanning coherent fiber-optic systems, THz wireless communications, and optical signal processing. Member of the German Physical Society (DPG).
-          </div>
-        </div>
-      </div>
-      <div class="member reveal" role="button" tabindex="0" data-photo="assets/team-ronald.jpg">
-        <div class="member-photo"><img src="assets/team-ronald.jpg" alt="" loading="lazy" /></div>
-        <div class="member-body">
-          <h3 class="member-name">Prof. Dr. Ronald Freund, MBA</h3>
-          <p class="member-role">Strategic &amp; Industry Advisor</p>
-          <p class="member-bio">
-            Professor, TU Berlin · Dr.-Ing. &amp; MBA (RWTH Aachen) · Head of
-            Photonic Networks &amp; Systems, Fraunhofer HHI · Co-Founder
-            &amp; former CTO, VPI Systems
-          </p>
-          <span class="member-more">View Profile →</span>
-          <div class="member-detail" hidden>
-            Full professor for Photonic Communication Systems at TU Berlin and Head of the Photonic Networks and Systems department at Fraunhofer HHI, where he has been since 1995. In 1997, he co-founded VPI Systems Inc. (formerly Broadband Network Design GmbH) and served as CTO, leading the development of physical-layer design software for optical networks and driving research collaborations with Sprint, AT&T, and the European Union. VPI Systems grew into a globally recognized industry standard and was subsequently acquired by Keysight Technologies. Holds Dr.-Ing. and Dipl.-Ing. degrees in Electrical Engineering from TU Ilmenau and an MBA from RWTH Aachen.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="languages" id="languages" aria-label="Languages spoken">
-    <div class="team-header reveal">
-      <span class="eyebrow-mono">LANGUAGES SPOKEN</span>
-      <span class="eyebrow-mono">INTERNATIONAL TEAM</span>
-    </div>
-    <ul class="lang-tags">
-      <li class="lang-tag reveal">English</li>
-      <li class="lang-tag reveal">French</li>
-      <li class="lang-tag reveal">German</li>
-      <li class="lang-tag reveal">Greek</li>
-      <li class="lang-tag reveal">Hindi</li>
-      <li class="lang-tag reveal">Indonesian</li>
-      <li class="lang-tag reveal">Korean</li>
-      <li class="lang-tag reveal">Malayalam</li>
-      <li class="lang-tag reveal">Mandarin</li>
-      <li class="lang-tag reveal">Marathi</li>
-      <li class="lang-tag reveal">Persian</li>
-      <li class="lang-tag reveal">Russian</li>
-      <li class="lang-tag reveal">Spanish</li>
-      <li class="lang-tag reveal">Sundanese</li>
-      <li class="lang-tag reveal">Tamil</li>
-      <li class="lang-tag reveal">Ukrainian</li>
-    </ul>
-  </section>
-
-  <div class="modal-overlay" id="member-modal" role="dialog" aria-modal="true" aria-labelledby="member-modal-name" hidden>
-    <div class="modal-card">
-      <button class="modal-close" type="button" aria-label="Close">&times;</button>
-      <img class="modal-photo" alt="" hidden />
-      <h3 class="modal-name" id="member-modal-name"></h3>
-      <p class="modal-role"></p>
-      <p class="modal-bio"></p>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Luxonnic home"><svg viewBox="35 41 1345 167" aria-hidden="true"><g class="o-bot"><path d="M688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93-1.75-.86-3.72-1.07-5.66-1.07h-63.07v51.2c0,5.06,1.23,9.74,3.68,14.03,2.45,4.14,5.75,7.44,9.89,9.89,4.29,2.45,8.97,3.68,14.03,3.68h110.4c5.06,0,9.66-1.23,13.8-3.68,4.29-2.45,7.67-5.75,10.12-9.89,2.45-4.29,3.68-8.97,3.68-14.03v-51.2h-63.03c-1.71,0-3.43.16-5,.83Z"/></g><g class="o-top"><path d="M753.02,55.29c-2.45-4.29-5.83-7.67-10.12-10.12-4.14-2.45-8.74-3.68-13.8-3.68h-110.4c-5.06,0-9.74,1.23-14.03,3.68-4.14,2.45-7.44,5.83-9.89,10.12-2.45,4.14-3.68,8.74-3.68,13.8v51.2h63.07c1.95,0,3.91-.21,5.66-1.07,4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16,1.56.68,3.27.84,4.98.83,12.09-.01,63.05-.01,63.05-.01v-51.18c0-5.06-1.23-9.66-3.68-13.8Z"/></g><path d="M1241.47,207.09c-5.06,0-9.74-1.23-14.03-3.68-4.14-2.45-7.44-5.75-9.89-9.89-2.45-4.29-3.68-8.97-3.68-14.03v-110.4c0-5.06,1.23-9.66,3.68-13.8,2.45-4.29,5.75-7.67,9.89-10.12,4.29-2.45,8.97-3.68,14.03-3.68h137.54v18.63h-137.54c-2.45,0-4.6.92-6.44,2.76-1.69,1.69-2.53,3.76-2.53,6.21v110.4c0,2.45.84,4.6,2.53,6.44,1.84,1.69,3.99,2.53,6.44,2.53h137.54v18.63h-137.54Z"/><path d="M1166.98,207.09V41.49h18.86v165.6h-18.86Z"/><path d="M973.31,207.09V41.49h25.53l121.44,144.44V41.49h18.63v165.6h-25.53l-121.44-144.44v144.44h-18.63Z"/><path d="M781.95,207.09V41.49h25.53l121.44,144.44V41.49h18.63v165.6h-25.53l-121.44-144.44v144.44h-18.63Z"/><path d="M402.53,207.09v-.23l69.46-82.57-69.46-82.57v-.23h23.92l57.73,68.31,57.5-68.31h23.92v.23l-69.46,82.57,69.69,82.57v.23h-24.15l-57.5-68.31-57.73,68.31h-23.92Z"/><path d="M241.5,207.09c-5.06,0-9.74-1.23-14.03-3.68-4.14-2.45-7.44-5.75-9.89-9.89-2.45-4.29-3.68-8.97-3.68-14.03V41.49h18.63v138c0,2.45.84,4.6,2.53,6.44,1.84,1.69,3.99,2.53,6.44,2.53h110.4c2.45,0,4.52-.84,6.21-2.53,1.84-1.84,2.76-3.99,2.76-6.44V41.49h18.63v138c0,5.06-1.23,9.74-3.68,14.03-2.45,4.14-5.83,7.44-10.12,9.89-4.14,2.45-8.74,3.68-13.8,3.68h-110.4Z"/><path d="M48.92,203.41c4.29,2.45,8.97,3.68,14.03,3.68h137.79v-18.63H62.96c-2.45,0-4.6-.84-6.44-2.53-1.69-1.84-2.53-3.99-2.53-6.44V41.49h-18.63v138c0,5.06,1.23,9.74,3.68,14.03,2.45,4.14,5.75,7.44,9.89,9.89Z"/></svg></a>
+  <nav aria-label="Main"><a href="about.html" aria-current="page">About</a><a class="btn" href="#contact">Get in touch</a></nav>
+</div></header>
+<main id="main">
+<section class="origin"><div class="wrap">
+  <h1>Born at<br>Fraunhofer HHI.</h1>
+  <p class="lede">Luxonnic is a spin-off in the making from the Photonic Networks and Systems department at the Fraunhofer Heinrich Hertz Institute, one of Europe’s leading communications research institutes. The founding team is still rooted there, building the photonic neural processor on the institute’s deep expertise in photonics and signal processing.</p>
+</div></section>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<section class="wrap team founders"><div class="side"><h2>Founders</h2></div>
+<ul class="people">
+<li><div class="card"><div class="pic"><img src="assets/team-inho.jpg" alt="Portrait of Dr. In-Ho Baek" width="480" height="480"></div><h3>Dr. In-Ho Baek</h3><p class="role">Co-founder, CEO</p><p class="bio">Dr.-Ing., TU Berlin. M.Sc. and B.Sc., KIT and KAIST. University lecturer since 2022. Best Student Paper Award, OECC 2026.</p><div class="btns"><a class="btn" href="book-inho.html" aria-label="Book 30 minutes with Dr. In-Ho Baek">Book 30 min</a><button class="btn line" data-profile aria-label="View profile of Dr. In-Ho Baek">View profile</button></div></div><p class="full" hidden>Scientist at Fraunhofer HHI in the Photonic Networks &amp; Systems department, formerly specializing in THz wireless communications, probabilistic constellation shaping, and real-time DSP. Holds a world record in 300 GHz dual-polarization THz transmission: 221.5 Gb/s over 500 m, the longest-range, highest-capacity THz link demonstrated at this frequency band. Dr.-Ing. from TU Berlin, M.Sc. and B.Sc. from KIT (Karlsruhe), Baden-Württemberg Scholar, KAIST exchange student, lecturer at Berlin Universities since 2022, and winner of the Best Student Paper Award at OECC 2026. Invited lecturer at Seoul National University (2026). Active in Korean–German R&amp;D partnership strategy spanning TIPA, Horizon Europe, and bilateral instruments. Reviewer for leading IEEE journals in photonics and wireless communications.</p></li>
+<li><div class="card"><div class="pic"><img src="assets/team-mahdi.jpg" alt="Portrait of Mahdi Kaveh" width="480" height="480"></div><h3>Mahdi Kaveh</h3><p class="role">Co-founder, CTO</p><p class="bio">Dual M.Sc., K. N. Toosi University and BHT Berlin. 9+ years in wireless telecom. Researcher at Fraunhofer HHI in neuromorphic computing and ML.</p><div class="btns"><a class="btn" href="book-mahdi.html" aria-label="Book 30 minutes with Mahdi Kaveh">Book 30 min</a><button class="btn line" data-profile aria-label="View profile of Mahdi Kaveh">View profile</button></div></div><p class="full" hidden>Research Associate in neuromorphic photonics at Fraunhofer HHI. His research focuses on photonic neural networks and reservoir computing with PICs for optical signal processing. Co-author on relevant publications in demonstrations of photonic reservoir computing for signal processing. Active contributor to national and international projects. Holds dual M.Sc. degrees in Electronic Engineering from K. N. Toosi University of Technology (Tehran) and BHT Berlin.</p></li>
+<li><div class="card"><div class="pic open"><svg viewBox="-27 -27 54 54" aria-hidden="true"><path d="M-20,-4c1.95,0,3.91-.21,5.66-1.07 4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16 1.56.68,3.27.84,4.98.83v8c-1.71,0-3.43.16-5,.83-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93-1.75-.86-3.72-1.07-5.66-1.07z"/></svg></div><h3>To be announced</h3><p class="role">Co-founder, CCO</p><p class="bio">Third founding team member. Details to be announced.</p></div></li>
+</ul></section>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<section class="wrap team "><div class="side"><h2>Advisory board</h2></div>
+<ul class="people">
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-ronald.jpg" alt="Portrait of Prof. Dr. Ronald Freund, MBA" width="480" height="480"></span><h3>Prof. Dr. Ronald Freund, MBA</h3><span style=display:block class="role">Strategic &amp; industry advisor</span><span style=display:block class="bio">Professor, TU Berlin. Head of Photonic Networks &amp; Systems, Fraunhofer HHI. Co-founder and former CTO, VPI Systems.</span><span class="more">View profile</span></button><p class="full" hidden>Full professor for Photonic Communication Systems at TU Berlin and Head of the Photonic Networks and Systems department at Fraunhofer HHI, where he has been since 1995. In 1997, he co-founded VPI Systems Inc. (formerly Broadband Network Design GmbH) and served as CTO, leading the development of physical-layer design software for optical networks and driving research collaborations with Sprint, AT&amp;T, and the European Union. VPI Systems grew into a globally recognized industry standard and was subsequently acquired by Keysight Technologies. Holds Dr.-Ing. and Dipl.-Ing. degrees in Electrical Engineering from TU Ilmenau and an MBA from RWTH Aachen.</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-colja.jpg" alt="Portrait of Dr. Colja Schubert" width="480" height="480"></span><h3>Dr. Colja Schubert</h3><span style=display:block class="role">Strategic scientific advisor</span><span style=display:block class="bio">Dr. rer. nat., TU Berlin. At Fraunhofer HHI since 2000. Head of the Submarine &amp; Core Systems group, deputy department head.</span><span class="more">View profile</span></button><p class="full" hidden>One of Europe's most recognized faces in high-speed optical transmission. Dr. rer. nat. in physics from TU Berlin (2004), with 25+ years at Fraunhofer HHI where he heads the Submarine &amp; Core Systems group and serves as Deputy Head of the Photonic Networks &amp; Systems department. Author and co-author of over 450 peer-reviewed papers spanning coherent fiber-optic systems, THz wireless communications, and optical signal processing. Member of the German Physical Society (DPG).</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-robert.jpg" alt="Portrait of Dr. Robert Elschner" width="480" height="480"></span><h3>Dr. Robert Elschner</h3><span style=display:block class="role">Technical &amp; scientific advisor</span><span style=display:block class="bio">Dr.-Ing., TU Berlin. At Fraunhofer HHI since 2010. High-speed coherent optical systems and real-time DSP. OFC Technical Program Committee.</span><span class="more">View profile</span></button><p class="full" hidden>Senior Scientist at Fraunhofer HHI's Photonic Networks and Systems department, where he has been part of the scientific staff since 2010. His expertise spans the design and implementation of high-speed coherent fiber-optical systems, with a particular focus on digital signal processing and its real-time implementation, the very domain Luxonnic's photonic neural processor is built to transform. Holds Dipl.-Ing. and Dr.-Ing. degrees in electrical engineering from TU Berlin (2006, 2011), with a research stint at École Nationale Supérieure des Télécommunications, Paris. Member of the Technical Program Committee of the Optical Fiber Communication Conference (OFC).</p></li>
+</ul></section>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<section class="wrap team "><div class="side"><h2>Core team</h2></div>
+<ul class="people">
+<li><div class="card"><div class="pic open"><svg viewBox="-27 -27 54 54" aria-hidden="true"><path d="M-20,-4c1.95,0,3.91-.21,5.66-1.07 4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16 1.56.68,3.27.84,4.98.83v8c-1.71,0-3.43.16-5,.83-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93-1.75-.86-3.72-1.07-5.66-1.07z"/></svg></div><h3>To be announced</h3><p class="role">Lead photonic design engineer</p><p class="bio">Joining the team soon. Details to be announced.</p></div></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-mariia.jpg" alt="Portrait of Mariia Sokolova" width="480" height="480"></span><h3>Mariia Sokolova</h3><span style=display:block class="role">Working Student - Junior marketing specialist</span><span style=display:block class="bio">Communications, marketing and business development.</span><span class="more">View profile</span></button><p class="full" hidden>Junior Marketing Specialist at Luxonnic, supporting communications, marketing, and business development as the company builds its public identity from the ground up. Working student alongside their studies in Kultur und Technik (Culture and Technology) at TU Berlin, focusing on science communication, media structures, and translating complex research for non-specialist audiences. Brings experience as a tutor and educational program organizer, with hands-on skills in LinkedIn strategy, content creation, and visual design for pitch decks and presentations. Completed a Summer School in Psycholinguistics at Utrecht University and holds a strong interest in AI infrastructure and B2B markets. Fluent in German, English, Ukrainian, and Russian, and is currently teaching herself Korean out of curiosity.</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-shuhan.jpg" alt="Portrait of Shuhan Miao" width="480" height="480"></span><h3>Shuhan Miao</h3><span style=display:block class="role">Working student, photonic devices &amp; optical communications</span><span style=display:block class="bio">B.Sc. EE candidate, TU Berlin. Silicon photonics thesis. Hackathon champion.</span><span class="more">View profile</span></button><p class="full" hidden>Electrical Engineering student at TU Berlin, specializing in microelectronics and information systems, with a thesis on multi-mode interference couplers for ultra-low-loss silicon nitride photonic integrated circuits, which sits squarely in Luxonnic's wheelhouse. Previously a Working Student Fullstack Engineer at Native Research GmbH, building AI orchestration and RAG retrieval pipelines, and has shipped flight software for the Innocube satellite as part of the SIERRA project. A serial hackathon winner: 1st place at the AI × TRMNL Hackathon, top 5% among 800+ participants at the Nokia FPGA Hackathon in Krakow, and a top-10 finish at Huawei's Tech Arena in Stockholm. Outside the lab, hosts music events at TU Berlin and has been teaching himself new tools out of curiosity since he built his first 3D models as a teenager chasing a ball-rolling video game.</p></li>
+</ul></section>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<section class="wrap team "><div class="side"><h2>Extended team</h2></div>
+<ul class="people">
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-prerana.jpg" alt="Portrait of Prerana Maheshwari" width="480" height="480"></span><h3>Prerana Maheshwari</h3><span style=display:block class="role">Visual designer, Fraunhofer HHI</span><span style=display:block class="bio">Brand and design systems. Matter and Meaning newsletter. M.A., Weißensee Academy of Art Berlin.</span><span class="more">View profile</span></button><p class="full" hidden>Visual designer at Fraunhofer Heinrich Hertz Institute, where the work covers the visual identity for research initiatives and funded projects: logos, branding systems, key visuals, pitch decks, and communication materials for conferences and trade fairs. Turns complex research in AI, photonics, and 5G/6G into visuals a non-specialist can follow, and maintains the institute's design system together with developers. Before joining Fraunhofer, ran the design studio Matter and Meaning for five years, delivering brand identity, UX research, and websites for clients. The Matter and Meaning newsletter on hardware, design, and innovation is still active. Earlier roles include motion and print design at Fraunhofer IPK and growth and brand design at the AR startup Scenery, where demos for Apple Vision Pro were produced. M.A. from Weißensee Academy of Art Berlin and B.A. in Textile Science and Design from the National Institute of Fashion Technology, India. Supporting Luxonnic on its visual identity and communication.</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-sarah.jpg" alt="Portrait of Sarah Nasution" width="480" height="480"></span><h3>Sarah Nasution</h3><span style=display:block class="role">Innovation &amp; entrepreneurship, ESMT Berlin</span><span style=display:block class="bio">Go-to-market, customer development and venture building.</span><span class="more">View profile</span></button><p class="full" hidden>Sarah Nasution works on venture building in the Innovation &amp; Entrepreneurship programme at ESMT Berlin, with a BSc in Physics from Institut Teknologi Bandung. The focus is on taking products from zero to market: customer discovery, positioning, outbound sequences, and go-to-market ownership from the first ideal customer profile to early distribution. Currently building an AI-native venture for production houses through ESMT's Summer Entrepreneurship Programme. Earlier work includes go-to-market strategy for WeekOne, a seed-stage HR tech SaaS, where positioning and messaging were built for enterprise compliance buyers. Co-founded the fashion brand Foldra Co., where paid campaign testing and community-led repeat purchases contributed to around 30% monthly sales growth. Known for turning technical product complexity into clear market narratives.</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-vaibhav.jpg" alt="Portrait of Vaibhav Jain" width="480" height="480"></span><h3>Vaibhav Jain</h3><span style=display:block class="role">Innovation &amp; entrepreneurship, ESMT Berlin</span><span style=display:block class="bio">Strategy, business operations, go-to-market and venture consulting.</span><span class="more">View profile</span></button><p class="full" hidden>Vaibhav Jain focuses on Innovation &amp; Entrepreneurship at ESMT Berlin, with a Bachelor of Business Administration in Entrepreneurship and Family Business Management from NMIMS Mumbai. Over three years of experience in startup growth, strategy, and operations, with a focus on B2B sales and go-to-market work. As Strategy &amp; Business Operations Associate in India, managed the sales cycles for more than ten enterprise clients in oil &amp; gas, power, and manufacturing. Drove 20% year-on-year revenue growth by entering three new verticals (pharma, smart cities, and water treatment) and grew the qualified inbound pipeline by 40%. In Berlin, led community growth for an early-stage platform, onboarding more than 50 members from scratch, and completed venture consulting projects with ESMT and the Vali Venture Club: market and ecosystem research for a defense technology startup, and KPI frameworks and dashboards for a digitalisation startup. Uses AI tools to speed up research and operations, and is interested in product development, company building, and tech-enabled business transformation.</p></li>
+<li><button class="card" data-profile><span style=display:block class="pic"><img src="assets/team-georgios.jpg" alt="Portrait of Georgios Zelenitsas" width="480" height="480"></span><h3>Georgios Zelenitsas</h3><span style=display:block class="role">Innovation &amp; entrepreneurship, ESMT Berlin</span><span style=display:block class="bio">Founder of LY. Go-to-market and sales, with a tax and consulting background.</span><span class="more">View profile</span></button><p class="full" hidden>Georgios Zelenitsas is the founder of LY, a digital loyalty product for independent gastro businesses that replaces paper stamp cards and gives owners real customer data. Ran customer discovery with café owners and their guests, then designed and piloted the MVP across three venues to test retention. Now owns go-to-market and sales, building the outreach pipeline for venues across Berlin. Also part of the Innovation &amp; Entrepreneurship programme at ESMT Berlin. Before ESMT, worked in tax and consulting: an internship in the tax certificate department of PwC in Athens, supporting cross-border M&amp;A and tax structuring for Greek and international clients. Holds a BBA from the University of Piraeus and won the Start Up University of Piraeus competition and the ICAEW Business Challenge 2022.</p></li>
+</ul></section>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<section class="wrap team"><div class="side"><h2>Languages spoken</h2><p>One international team.</p></div>
+<ul class="langs"><li>English</li><li>French</li><li>German</li><li>Greek</li><li>Hindi</li><li>Indonesian</li><li>Korean</li><li>Malayalam</li><li>Mandarin</li><li>Marathi</li><li>Persian</li><li>Russian</li><li>Spanish</li><li>Sundanese</li><li>Tamil</li><li>Ukrainian</li></ul></section>
+<dialog aria-label="Team profile"><div class="sheet"><div class="pic"><img alt="" src="assets/team-inho.jpg"></div><div><h3></h3><p class="role"></p><p class="bio"></p><button class="btn" data-close>Close</button></div></div></dialog>
+<div class="slit" aria-hidden="true"><svg viewBox="594 94.3 160 60" aria-hidden="true"><path d="M594,124.3L650,121.6C653,121.4,656.5,120.8,659.82,119.22c4.87-2.4,10.85-8.17,11.27-21.93h6c.21,6.48,2.17,18.08,11.57,22.16C691.5,120.6,694,121.3,698,121.6L754,124.3L698,127C694,127.3,691.5,128,688.66,129.12c-9.4,4.08-11.36,15.68-11.57,22.17h-6c-.42-13.76-6.4-19.52-11.27-21.93C656.5,127.8,653,127.2,650,127Z"/></svg></div>
+<div class="end">
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Building the next<br>data link? Let’s talk.</h2>
+    <div class="btns"><a class="btn white" href="mailto:luxonnic@hhi.fraunhofer.de">Get in touch</a><a class="mail" href="mailto:luxonnic@hhi.fraunhofer.de">luxonnic@hhi.fraunhofer.de</a></div>
   </div>
-
-  <footer class="footer-cta">
-    <a
-      class="footer-cta-link reveal"
-      href="mailto:luxonnic@hhi.fraunhofer.de"
-      >Get in Touch</a
-    >
-
-    <div class="affiliation reveal">
-      <span class="affiliation-label">Part of the</span>
-      <a
-        class="affiliation-link"
-        href="https://www.xg-incubator.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          class="affiliation-logo"
-          src="assets/xg-incubator-logo.webp"
-          alt="xG Incubator"
-          width="152"
-          height="22"
-        />
-      </a>
-    </div>
-
-    <div class="footer-bar">
-      © 2026 LUXONNIC · Berlin · Fraunhofer Spin-Off ·
-      <a href="impressum.html">Impressum &amp; Datenschutz</a>
-    </div>
-  </footer>
-
-  <script src="assets/background.js"></script>
-  <script src="assets/cursor.js"></script>
-  <script src="assets/reveal.js"></script>
-  <script src="assets/member-modal.js"></script>
-  <script src="assets/waves3d.js"></script>
+</section>
+<footer><div class="wrap"><span>© 2026 Luxonnic, Berlin</span><span>A Fraunhofer spin-off, part of the <a href="https://www.xg-incubator.com/">xG Incubator</a></span><a class="r" href="impressum.html">Impressum &amp; Datenschutz</a></div></footer>
+</div>
+</main>
+<script src="js/site.js"></script>
 </body>
 </html>
